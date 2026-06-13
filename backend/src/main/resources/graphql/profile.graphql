@@ -1,0 +1,23 @@
+query getUserProfile($username: String!) {
+  matchedUser(username: $username) {
+    username
+
+    submitStats {
+      acSubmissionNum {
+        difficulty
+        count
+      }
+
+      totalSubmissionNum {
+        difficulty
+        count
+      }
+    }
+
+    profile {
+      ranking
+      reputation
+      starRating
+    }
+  }
+}

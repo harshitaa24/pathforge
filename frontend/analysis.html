@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+          initial-scale=1.0">
+
+    <title>PathForge Analysis</title>
+
+    <link rel="stylesheet"
+          href="css/analysis.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="analysis-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            PATHFORGE
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="analysis.html"
+               class="active">
+                Analysis
+            </a>
+
+            <a href="roadmap.html">
+                Roadmap
+            </a>
+
+        </nav>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <div class="top-section">
+
+            <h1>
+                Topic Analysis 📈
+            </h1>
+
+            <p>
+                Deep insights into your
+                coding strengths and weaknesses.
+            </p>
+
+        </div>
+
+        <!-- WEAK -->
+
+        <section>
+
+            <h2 class="section-title weak">
+                🔴 Weak Areas
+            </h2>
+
+            <div id="weakTopics"
+                 class="topic-grid">
+
+            </div>
+
+        </section>
+
+        <!-- MODERATE -->
+
+        <section>
+
+            <h2 class="section-title moderate">
+                🟡 Needs Practice
+            </h2>
+
+            <div id="moderateTopics"
+                 class="topic-grid">
+
+            </div>
+
+        </section>
+
+        <!-- STRONG -->
+
+        <section>
+
+            <h2 class="section-title strong">
+                🟢 Strong Areas
+            </h2>
+
+            <div id="strongTopics"
+                 class="topic-grid">
+
+            </div>
+
+        </section>
+
+        <!-- METRICS -->
+
+        <section class="metrics-section">
+
+            <div class="metric-card">
+
+                <h4>
+                    Acceptance Rate
+                </h4>
+
+                <h2 id="acceptanceRate">
+                    --
+                </h2>
+
+            </div>
+
+            <div class="metric-card">
+
+                <h4>
+                    Consistency Score
+                </h4>
+
+                <h2 id="consistencyScore">
+                    --
+                </h2>
+
+            </div>
+
+            <div class="metric-card">
+
+                <h4>
+                    Readiness Score
+                </h4>
+
+                <h2 id="readinessScore">
+                    --
+                </h2>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/analysis.js"></script>
+
+</body>
+</html>

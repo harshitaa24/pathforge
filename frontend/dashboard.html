@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+          initial-scale=1.0">
+
+    <title>PathForge Dashboard</title>
+
+    <link rel="stylesheet"
+          href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            PATHFORGE
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html"
+               class="active">
+                Dashboard
+            </a>
+
+            <a href="analysis.html">
+                Analysis
+            </a>
+
+            <a href="roadmap.html">
+                Roadmap
+            </a>
+
+        </nav>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <div>
+                <h1>
+                    Welcome Back 👋
+                </h1>
+
+                <p>
+                    Track your coding
+                    growth journey
+                </p>
+            </div>
+
+        </div>
+
+        <!-- HERO CARDS -->
+
+        <section class="hero-cards">
+
+            <div class="glass-card">
+
+                <h3>Profile Badge</h3>
+
+                <div id="badgeName"
+                     class="badge-text">
+                    Loading...
+                </div>
+
+                <p id="badgeDescription">
+                    Fetching profile...
+                </p>
+
+            </div>
+
+            <div class="glass-card">
+
+                <h3>Readiness Score</h3>
+
+                <div class="score"
+                     id="readinessScore">
+
+                    --
+                </div>
+
+                <p id="readinessStatus">
+                    Loading...
+                </p>
+
+            </div>
+
+            <div class="glass-card">
+
+                <h3>Consistency</h3>
+
+                <div class="score"
+                     id="consistencyScore">
+
+                    --
+                </div>
+
+                <p id="consistencyStatus">
+                    Loading...
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- QUICK STATS -->
+
+        <section class="quick-stats">
+
+            <div class="glass-card stat-card">
+                <h4>Total Solved</h4>
+                <h2 id="totalSolved">
+                    --
+                </h2>
+            </div>
+
+            <div class="glass-card stat-card">
+                <h4>Easy</h4>
+                <h2 id="easySolved">
+                    --
+                </h2>
+            </div>
+
+            <div class="glass-card stat-card">
+                <h4>Medium</h4>
+                <h2 id="mediumSolved">
+                    --
+                </h2>
+            </div>
+
+            <div class="glass-card stat-card">
+                <h4>Hard</h4>
+                <h2 id="hardSolved">
+                    --
+                </h2>
+            </div>
+
+            <div class="glass-card stat-card">
+                <h4>Contest Rating</h4>
+                <h2 id="contestRating">
+                    --
+                </h2>
+            </div>
+
+            <div class="glass-card stat-card">
+                <h4>Current Streak</h4>
+                <h2 id="currentStreak">
+                    --
+                </h2>
+            </div>
+
+        </section>
+
+        
+<!-- CHARTS -->
+
+<section class="charts-section">
+
+    <div class="glass-card chart-card">
+
+        <h3>
+            Difficulty Distribution
+        </h3>
+
+        <div class="chart-wrapper">
+
+            <canvas id="difficultyChart">
+
+            </canvas>
+
+        </div>
+
+    </div>
+
+    <div class="glass-card chart-card">
+
+        <h3>
+            Topic Coverage
+        </h3>
+
+        <div class="chart-wrapper">
+
+            <canvas id="topicChart">
+
+            </canvas>
+
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+query userCalendar($username: String!) {
+  matchedUser(username: $username) {
+    userCalendar {
+      submissionCalendar
+    }
+  }
+}
