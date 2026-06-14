@@ -1,6 +1,18 @@
-target/
-.idea/
+# IDE files
 .vscode/
+.idea/
+
+# Logs
+*.log
+
+# Database
 *.db
-*.class
+
+# Build files
+target/
+build/
+dist/
+
+# OS files
 .DS_Store
+Thumbs.db
