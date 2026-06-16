@@ -19,17 +19,21 @@ public class User {
 
     private String leetcodeUsername;
 
+    private String platform;
+
     public User() {
     }
 
     public User(String name, String email,
                 String password,
-                String leetcodeUsername) {
+                String leetcodeUsername,
+            String platform) {
 
         this.name = name;
         this.email = email;
         this.password = password;
         this.leetcodeUsername = leetcodeUsername;
+        this.platform = platform;
     }
 
     public Long getId() {
@@ -67,4 +71,12 @@ public class User {
     public void setLeetcodeUsername(String leetcodeUsername) {
         this.leetcodeUsername = leetcodeUsername;
     }
+
+    public String getPlatform() {
+    return platform;
+}
+
+public void setPlatform(String platform) {
+    this.platform = platform;
+}
 }

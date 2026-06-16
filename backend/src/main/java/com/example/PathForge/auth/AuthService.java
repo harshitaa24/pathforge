@@ -31,7 +31,9 @@ public class AuthService {
                 request.getName(),
                 request.getEmail(),
                 request.getPassword(),
-                request.getLeetcodeUsername()
+                request.getLeetcodeUsername(),
+                request.getPlatform()
+                
         );
 
         userRepository.save(user);
@@ -65,8 +67,9 @@ public class AuthService {
     }
 
     return new ApiResponse(
-            true,
-            "Login successful"
-    );
+        true,
+        "Login successful",
+        user.getPlatform()
+);
 }
 }

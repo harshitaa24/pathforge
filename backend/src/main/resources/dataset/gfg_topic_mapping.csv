@@ -1,0 +1,820 @@
+#,Problem Name,Topic
+1,Largest Element,Arrays
+2,Second Largest Element,Arrays
+3,Check if the Array is Sorted II,Arrays
+4,Remove duplicates from Sorted array,Arrays
+5,Left Rotate Array by One,Arrays
+6,Left Rotate Array by K Places,Arrays
+7,Move Zeros to End,Arrays
+8,Linear Search,Arrays
+9,Union of two sorted arrays,Arrays
+10,Find missing number,Arrays
+11,Maximum Consecutive Ones,Arrays
+12,"Find the number that appears once, and other numbers twice",Arrays
+13,Longest subarray with given sum K (positives),Arrays
+14,Longest subarray with sum K,Arrays
+15,Two Sum,Arrays
+16,Sort an array of 0's 1's and 2's,Arrays
+17,Majority Element-I,Arrays
+18,Kadane's Algorithm,Arrays
+19,Print subarray with maximum subarray sum,Arrays
+20,Stock Buy and Sell,Arrays
+21,Rearrange array elements by sign,Arrays
+22,Next Permutation,Arrays
+23,Leaders in an Array,Arrays
+24,Longest Consecutive Sequence in an Array,Arrays
+25,Set Matrix Zeroes,Arrays
+26,Rotate matrix by 90 degrees,Arrays
+27,Print the matrix in spiral manner,Arrays
+28,Count subarrays with given sum,Arrays
+29,Pascal's Triangle I,Arrays
+30,Majority Element-II,Arrays
+31,3 Sum,Arrays
+32,4 Sum,Arrays
+33,Largest Subarray with Sum 0,Arrays
+34,Count subarrays with given xor K,Arrays
+35,Merge Overlapping Subintervals,Arrays
+36,Merge two sorted arrays without extra space,Arrays
+37,Find the repeating and missing number,Arrays
+38,Count Inversions,Arrays
+39,Reverse Pairs,Arrays
+40,Maximum Product Subarray in an Array,Arrays
+41,Search X in sorted array,Binary Search
+42,Lower Bound,Binary Search
+43,Upper Bound,Binary Search
+44,Search insert position,Binary Search
+45,Floor and Ceil in Sorted Array,Binary Search
+46,First and last occurrence,Binary Search
+47,Count Occurrences in a Sorted Array,Binary Search
+48,Search in rotated sorted array-I,Binary Search
+49,Search in rotated sorted array-II,Binary Search
+50,Find minimum in Rotated Sorted Array,Binary Search
+51,Find out how many times the array is rotated,Binary Search
+52,Single element in a Sorted Array,Binary Search
+53,Find peak element,Binary Search
+54,Find square root of a number,Binary Search
+55,Find Nth root of a number,Binary Search
+56,Koko eating bananas,Binary Search
+57,Minimum days to make M bouquets,Binary Search
+58,Find the smallest divisor,Binary Search
+59,Capacity to Ship Packages Within D Days,Binary Search
+60,Kth Missing Positive Number,Binary Search
+61,Aggressive Cows,Binary Search
+62,Book Allocation Problem,Binary Search
+63,Split array - largest sum,Binary Search
+64,Painter's Partition,Binary Search
+65,Minimize Max Distance to Gas Station,Binary Search
+66,Median of 2 sorted arrays,Binary Search
+67,Kth element of 2 sorted arrays,Binary Search
+68,Find row with maximum 1's,Binary Search
+69,Search in a 2D matrix,Binary Search
+70,Search in 2D matrix - II,Binary Search
+71,Find Peak Element - II,Binary Search
+72,Matrix Median,Binary Search
+73,Remove Outermost Parentheses,Strings
+74,Reverse words in a given string / Palindrome Check,Strings
+75,Largest Odd Number in a String,Strings
+76,Longest Common Prefix,Strings
+77,Isomorphic String,Strings
+78,Rotate String,Strings
+79,Check if two strings are anagram of each other,Strings
+80,Sort Characters by Frequency,Strings
+81,Maximum Nesting Depth of the Parentheses,Strings
+82,Roman to Integer,Strings
+83,String to Integer (atoi),Strings
+84,Count Number of Substrings,Strings
+85,Longest Palindromic Substring,Strings
+86,Sum of Beauty of All Substrings,Strings
+87,Reverse every word in a string,Strings
+88,Introduction to Singly LinkedList,Linked List
+89,Insertion at the head of Linked List,Linked List
+90,Deletion of the head of LL,Linked List
+91,Find the length of the Linked List,Linked List
+92,Search in Linked List,Linked List
+93,Introduction to Doubly LL,Linked List
+94,Insert node before head in Doubly Linked List,Linked List
+95,Delete head of Doubly Linked List,Linked List
+96,Reverse a Doubly Linked List,Linked List
+97,Middle of a LinkedList [TortoiseHare Method],Linked List
+98,Reverse a LinkedList [Iterative],Linked List
+99,Reverse a LL [Recursive],Linked List
+100,Detect a loop in LL,Linked List
+101,Find the starting point in LL,Linked List
+102,Length of loop in LL,Linked List
+103,Check if LL is palindrome or not,Linked List
+104,Segregate odd and even nodes in Linked List,Linked List
+105,Remove Nth node from the back of the LL,Linked List
+106,Delete the middle node in LL,Linked List
+107,Sort LL,Linked List
+108,Sort a Linked List of 0's 1's and 2's,Linked List
+109,Find the intersection point of Y LL,Linked List
+110,Add one to a number represented by LL,Linked List
+111,Add two numbers in Linked List,Linked List
+112,Delete all occurrences of a key in DLL,Linked List
+113,Find Pairs with Given Sum in Doubly Linked List,Linked List
+114,Remove duplicates from sorted DLL,Linked List
+115,Reverse LL in group of given size K,Linked List
+116,Rotate a LL,Linked List
+117,Flattening of LL,Linked List
+118,Clone a LL with random and next pointer,Linked List
+119,Recursive Implementation of atoi(),Recursion
+120,"Pow(x, n)",Recursion
+121,Count Good Numbers,Recursion
+122,Sort a stack using recursion,Recursion
+123,Reverse a Stack,Recursion
+124,Generate Binary Strings Without Consecutive 1s,Recursion
+125,Generate Parentheses,Recursion
+126,Power Set,Recursion
+127,Count all subsequences with sum K,Recursion
+128,Check if there exists a subsequence with sum K,Recursion
+129,Combination Sum,Recursion
+130,Combination Sum II,Recursion
+131,Subsets I,Recursion
+132,Subsets II,Recursion
+133,Combination Sum III,Recursion
+134,Letter Combinations of a Phone Number,Recursion
+135,Palindrome partitioning,Recursion
+136,Word Search,Recursion
+137,N Queen,Recursion
+138,Rat in a Maze,Recursion
+139,Word Break,Recursion
+140,M Coloring Problem,Recursion
+141,Sudoku Solver,Recursion
+142,Expression Add Operators,Recursion
+143,Introduction to Bits and Tricks,Bit Manipulation
+144,Check if the i-th bit is Set or Not,Bit Manipulation
+145,Check if a Number is Odd or Not,Bit Manipulation
+146,Check if a Number is Power of 2 or Not,Bit Manipulation
+147,Count the Number of Set Bits,Bit Manipulation
+148,Set/Unset the rightmost unset bit,Bit Manipulation
+149,Swap Two Numbers,Bit Manipulation
+150,Divide two numbers without multiplication and division,Bit Manipulation
+151,Minimum Bit Flips to Convert Number,Bit Manipulation
+152,Single Number - I,Bit Manipulation
+153,Power Set Bit Manipulation,Bit Manipulation
+154,XOR of numbers in a given range,Bit Manipulation
+155,Single Number - III,Bit Manipulation
+156,Print Prime Factors of a Number,Bit Manipulation
+157,Divisors of a Number,Bit Manipulation
+158,Count primes in range L to R,Bit Manipulation
+159,Prime factorisation of a Number,Bit Manipulation
+160,"Pow(x,n)",Bit Manipulation
+161,Implement Stack using Arrays,Stack and Queues
+162,Implement Queue using Arrays,Stack and Queues
+163,Implement Stack using Queue,Stack and Queues
+164,Implement Queue using Stack,Stack and Queues
+165,Implement stack using Linkedlist,Stack and Queues
+166,Implement queue using Linkedlist,Stack and Queues
+167,Balanced Paranthesis,Stack and Queues
+168,Implement Min Stack,Stack and Queues
+169,Infix to Postfix Conversion,Stack and Queues
+170,Prefix to Infix Conversion,Stack and Queues
+171,Prefix to Postfix Conversion,Stack and Queues
+172,Postfix to Prefix Conversion,Stack and Queues
+173,Postfix to Infix Conversion,Stack and Queues
+174,Infix to Prefix Conversion,Stack and Queues
+175,Next Greater Element,Stack and Queues
+176,Next Greater Element - 2,Stack and Queues
+177,Next Smaller Element,Stack and Queues
+178,Number of Greater Elements to the Right,Stack and Queues
+179,Trapping Rainwater,Stack and Queues
+180,Sum of Subarray Minimums,Stack and Queues
+181,Asteroid Collision,Stack and Queues
+182,Sum of Subarray Ranges,Stack and Queues
+183,Remove K Digits,Stack and Queues
+184,Largest rectangle in a histogram,Stack and Queues
+185,Maximum Rectangles,Stack and Queues
+186,Sliding Window Maximum,Stack and Queues
+187,Stock span problem,Stack and Queues
+188,Celebrity Problem,Stack and Queues
+189,LRU Cache,Stack and Queues
+190,LFU Cache,Stack and Queues
+191,Longest Substring Without Repeating Characters,Sliding Window
+192,Max Consecutive Ones III,Sliding Window
+193,Fruit Into Baskets,Sliding Window
+194,Longest Repeating Character Replacement,Sliding Window
+195,Binary Subarrays With Sum,Sliding Window
+196,Count number of Nice subarrays,Sliding Window
+197,Number of Substrings Containing All Three Characters,Sliding Window
+198,Maximum Points You Can Obtain from Cards,Sliding Window
+199,Longest Substring With At Most K Distinct Characters,Sliding Window
+200,Subarrays with K Different Integers,Sliding Window
+201,Minimum Window Substring,Sliding Window
+202,Minimum Window Subsequence,Sliding Window
+203,Heaps (Theory),Heaps
+204,Implement Min Heap,Heaps
+205,Check if an array represents a min heap,Heaps
+206,Convert Min Heap to Max Heap,Heaps
+207,K-th Largest element in an array,Heaps
+208,Kth smallest element in an array,Heaps
+209,Sort K sorted array,Heaps
+210,Merge K sorted Lists,Heaps
+211,Replace Elements by Their Rank,Heaps
+212,Task Scheduler,Heaps
+213,Hand of Straights,Heaps
+214,Design Twitter,Heaps
+215,Minimum Cost to Connect Sticks,Heaps
+216,Kth largest element in a stream of running integers,Heaps
+217,Maximum Sum Combination,Heaps
+218,Find Median from Data Stream,Heaps
+219,Top K Frequent Elements,Heaps
+220,Assign Cookies,Greedy
+221,Fractional Knapsack,Greedy
+222,Lemonade Change,Greedy
+223,Valid Paranthesis Checker,Greedy
+224,N meetings in one room,Greedy
+225,Jump Game - I,Greedy
+226,Jump Game II,Greedy
+227,Minimum number of platforms required for a railway,Greedy
+228,Job sequencing Problem,Greedy
+229,Candy,Greedy
+230,Shortest Job First,Greedy
+231,Program for Least Recently Used (LRU) Page Replacement Algorithm,Greedy
+232,Insert Interval,Greedy
+233,Merge Intervals,Greedy
+234,Non-overlapping Intervals,Greedy
+235,Introduction to Trees,Binary Trees
+236,Binary Tree Representation,Binary Trees
+237,"Pre, Post, Inorder in one traversal",Binary Trees
+238,Preorder Traversal,Binary Trees
+239,Inorder Traversal of Binary Tree,Binary Trees
+240,Postorder Traversal,Binary Trees
+241,Level Order Traversal,Binary Trees
+242,Iterative Preorder Traversal of Binary Tree,Binary Trees
+243,Iterative Inorder Traversal of Binary Tree,Binary Trees
+244,Post-order Traversal of Binary Tree using 2 stack,Binary Trees
+245,Post-order Traversal of Binary Tree using 1 stack,Binary Trees
+246,"Preorder, Inorder, and Postorder Traversal in one Traversal",Binary Trees
+247,Maximum Depth in BT,Binary Trees
+248,Check for balanced binary tree,Binary Trees
+249,Diameter of Binary Tree,Binary Trees
+250,Maximum path sum,Binary Trees
+251,Check if two trees are identical or not,Binary Trees
+252,Zig Zag or Spiral Traversal,Binary Trees
+253,Boundary Traversal,Binary Trees
+254,Vertical Order Traversal,Binary Trees
+255,Top View of BT,Binary Trees
+256,Bottom view of BT,Binary Trees
+257,Right/Left View of Binary Tree,Binary Trees
+258,Symmetric Binary Tree,Binary Trees
+259,Print root to leaf path in BT,Binary Trees
+260,LCA in BT,Binary Trees
+261,Maximum Width of BT,Binary Trees
+262,Children Sum Property in Binary Tree,Binary Trees
+263,Print all nodes at a distance of K in BT,Binary Trees
+264,Minimum time taken to burn the BT from a given Node,Binary Trees
+265,Count total nodes in a complete BT,Binary Trees
+266,Requirements needed to construct a unique BT,Binary Trees
+267,Construct a BT from Preorder and Inorder,Binary Trees
+268,Construct the Binary Tree from Postorder and Inorder Traversal,Binary Trees
+269,Serialize and De-serialize BT,Binary Trees
+270,Morris Preorder Traversal of a Binary Tree,Binary Trees
+271,Morris Inorder Traversal of a Binary Tree,Binary Trees
+272,Flatten Binary Tree to Linked List,Binary Trees
+273,Introduction to BST,Binary Search Trees
+274,Search in a Binary Search Tree,Binary Search Trees
+275,Find Min/Max in BST,Binary Search Trees
+276,Floor and Ceil in a BST,Binary Search Trees
+277,Floor in a Binary Search Tree,Binary Search Trees
+278,Insert a given node in BST,Binary Search Trees
+279,Delete a node in BST,Binary Search Trees
+280,Kth Smallest and Largest element in BST,Binary Search Trees
+281,Check if a tree is a BST or not,Binary Search Trees
+282,LCA in BST,Binary Search Trees
+283,Construct a BST from a preorder traversal,Binary Search Trees
+284,Inorder Successor/Predecessor in BST,Binary Search Trees
+285,Merge 2 BST's,Binary Search Trees
+286,Two Sum In BST | Check if there exists a pair with Sum K,Binary Search Trees
+287,Correct BST with two nodes swapped,Binary Search Trees
+288,Largest BST in Binary Tree,Binary Search Trees
+289,Introduction to Graph,Graphs
+290,Graph Representation | C++,Graphs
+291,Graph Representation | Java,Graphs
+292,Connected Components,Graphs
+293,Traversal Techniques (BFS),Graphs
+294,DFS,Graphs
+295,Number of provinces,Graphs
+296,Connected Components Problem in Matrix,Graphs
+297,Rotten Oranges,Graphs
+298,Flood fill algorithm,Graphs
+299,Cycle Detection in Undirected Graph (bfs),Graphs
+300,Detect a cycle in an undirected graph (dfs),Graphs
+301,Distance of nearest cell having one,Graphs
+302,Surrounded Regions,Graphs
+303,Number of enclaves,Graphs
+304,Word ladder I,Graphs
+305,Word ladder II,Graphs
+306,Number of islands,Graphs
+307,Bipartite Graph (DFS),Graphs
+308,Cycle Detection in Directed Graph (DFS),Graphs
+309,Topo Sort,Graphs
+310,Topological sort (Kahn's algorithm),Graphs
+311,Detect a cycle in a directed graph,Graphs
+312,Course Schedule I,Graphs
+313,Course Schedule II,Graphs
+314,Find eventual safe states,Graphs
+315,Alien Dictionary,Graphs
+316,Shortest path in undirected graph with unit weights,Graphs
+317,Shortest path in DAG,Graphs
+318,Dijkstra's Algorithm,Graphs
+319,Why priority Queue is used in Dijkstra's Algorithm,Graphs
+320,Shortest Distance in a Binary Maze,Graphs
+321,Path with minimum effort,Graphs
+322,Cheapest flight within K stops,Graphs
+323,Network Delay Time,Graphs
+324,Number of ways to arrive at destination,Graphs
+325,Minimum multiplications to reach end,Graphs
+326,Bellman Ford Algorithm,Graphs
+327,Floyd Warshall Algorithm,Graphs
+328,Find the city with the smallest number of neighbors,Graphs
+329,MST theory,Graphs
+330,Prim's Algorithm,Graphs
+331,Disjoint Set,Graphs
+332,Find the MST weight (Kruskal's),Graphs
+333,Number of operations to make network connected,Graphs
+334,Most stones removed with same row or column,Graphs
+335,Accounts merge,Graphs
+336,Number of islands II,Graphs
+337,Making a large island,Graphs
+338,Swim in Rising Water,Graphs
+339,Bridges in graph,Graphs
+340,Articulation point in graph,Graphs
+341,Kosaraju's algorithm,Graphs
+342,Introduction to DP,Dynamic Programming
+343,Climbing stairs,Dynamic Programming
+344,Frog Jump,Dynamic Programming
+345,Frog jump with K distances,Dynamic Programming
+346,Maximum sum of non adjacent elements,Dynamic Programming
+347,House robber,Dynamic Programming
+348,Ninja's training,Dynamic Programming
+349,Grid Unique Paths,Dynamic Programming
+350,Unique paths II,Dynamic Programming
+351,Minimum Falling Path Sum,Dynamic Programming
+352,Triangle,Dynamic Programming
+353,Ninja and his Friends,Dynamic Programming
+354,Subset sum equal to target,Dynamic Programming
+355,Partition equal subset sum,Dynamic Programming
+356,Partition a set into two subsets with minimum absolute sum difference,Dynamic Programming
+357,Count subsets with sum K,Dynamic Programming
+358,Count partitions with given difference,Dynamic Programming
+359,Minimum Coins,Dynamic Programming
+360,Target sum,Dynamic Programming
+361,Coin Change 2,Dynamic Programming
+362,Unbounded knapsack,Dynamic Programming
+363,Rod Cutting Problem,Dynamic Programming
+364,Longest common subsequence,Dynamic Programming
+365,Print Longest Common Subsequence,Dynamic Programming
+366,Longest common substring,Dynamic Programming
+367,Longest palindromic subsequence,Dynamic Programming
+368,Minimum insertions to make string palindrome,Dynamic Programming
+369,Minimum insertions or deletions to convert string A to B,Dynamic Programming
+370,Shortest common supersequence,Dynamic Programming
+371,Distinct subsequences,Dynamic Programming
+372,Edit distance,Dynamic Programming
+373,Wildcard matching,Dynamic Programming
+374,Best time to buy and sell stock,Dynamic Programming
+375,Best time to buy and sell stock II,Dynamic Programming
+376,Best time to buy and sell stock III,Dynamic Programming
+377,Best time to buy and sell stock IV,Dynamic Programming
+378,Best Time to Buy and Sell Stock with Cooldown,Dynamic Programming
+379,Best time to buy and sell stock with transaction fees,Dynamic Programming
+380,Longest Increasing Subsequence,Dynamic Programming
+381,Print Longest Increasing Subsequence,Dynamic Programming
+382,Longest Increasing Subsequence (Binary Search),Dynamic Programming
+383,Largest Divisible Subset,Dynamic Programming
+384,Longest String Chain,Dynamic Programming
+385,Longest Bitonic Subsequence,Dynamic Programming
+386,Number of Longest Increasing Subsequences,Dynamic Programming
+387,Matrix chain multiplication,Dynamic Programming
+388,Matrix Chain Multiplication (Bottom-Up),Dynamic Programming
+389,Minimum cost to cut the stick,Dynamic Programming
+390,Burst balloons,Dynamic Programming
+391,Different Ways to Evaluate a Boolean Expression,Dynamic Programming
+392,Palindrome partitioning II,Dynamic Programming
+393,Partition Array for Maximum Sum,Dynamic Programming
+394,Maximum Rectangle Area with all 1's,Dynamic Programming
+395,Count Square Submatrices with All Ones,Dynamic Programming
+396,Trie Implementation and Operations,Tries
+397,Trie Implementation and Advanced Operations,Tries
+398,Longest Word with All Prefixes,Tries
+399,Number of distinct substrings in a string,Tries
+400,Maximum XOR of two numbers in an array,Tries
+401,Maximum Xor with an element from an array,Tries
+402,Minimum number of bracket reversals to make an expression balanced,Strings
+403,Count and say,Strings
+404,Rabin Karp Algorithm,Strings
+405,KMP Algorithm or LPS array,Strings
+406,Shortest Palindrome,Strings
+407,Longest happy prefix,Strings
+408,Count Palindromic Subsequences,Strings
+409,Reverse an Array/String,Arrays
+410,Find the maximum and minimum element in an array,Arrays
+411,Find the Kth max and min element of an array,Arrays
+412,"Given an array which consists of only 0, 1 and 2. Sort the array without using any sorting algo",Arrays
+413,Move all the negative elements to one side of the array,Arrays
+414,Find the Union and Intersection of the two sorted arrays,Arrays
+415,Write a program to cyclically rotate an array by one,Arrays
+416,Find Largest sum contiguous Subarray,Arrays
+417,Minimize the maximum difference between heights,Arrays
+418,Minimum no. of Jumps to reach end of an array,Arrays
+419,Find duplicate in an array of N+1 Integers,Arrays
+420,Merge 2 sorted arrays without using Extra space,Arrays
+421,Kadane's Algo,Arrays
+422,Count Inversion,Arrays
+423,Find all pairs on integer array whose sum is equal to given number,Arrays
+424,Find common elements In 3 sorted arrays,Arrays
+425,Rearrange the array in alternating positive and negative items with O(1) extra space,Arrays
+426,Find if there is any subarray with sum equal to 0,Arrays
+427,Find factorial of a large number,Arrays
+428,Find maximum product subarray,Arrays
+429,Find longest consecutive subsequence,Arrays
+430,"Given an array of size n and a number k, find all elements that appear more than n/k times",Arrays
+431,Maximum profit by buying and selling a share at most twice,Arrays
+432,Find whether an array is a subset of another array,Arrays
+433,Find the triplet that sum to a given value,Arrays
+434,Trapping Rain water problem,Arrays
+435,Chocolate Distribution problem,Arrays
+436,Smallest Subarray with sum greater than a given value,Arrays
+437,Three way partitioning of an array around a given value,Arrays
+438,Minimum swaps required bring elements less equal K together,Arrays
+439,Minimum no. of operations required to make an array palindrome,Arrays
+440,Median of 2 sorted arrays of equal size,Arrays
+441,Median of 2 sorted arrays of different size,Arrays
+442,Spiral traversal on a Matrix,Arrays
+443,Search an element in a Matrix,Arrays
+444,Find median in a row wise sorted matrix,Arrays
+445,Find row with maximum no. of 1's,Arrays
+446,Print elements in sorted order using row-column wise sorted matrix,Arrays
+447,Maximum size rectangle,Arrays
+448,Find a specific pair in matrix,Arrays
+449,Kth smallest element in a row-column wise sorted matrix,Arrays
+450,Common elements in all rows of a given matrix,Arrays
+451,Reverse a String,Strings
+452,Check whether a String is Palindrome or not,Strings
+453,Find Duplicate characters in a string,Strings
+454,Why strings are immutable in Java?,Strings
+455,Write a Code to check whether one string is a rotation of another,Strings
+456,Write a Program to check whether a string is a valid shuffle of two strings or not,Strings
+457,Count and Say problem,Strings
+458,Find Longest Palindrome in a string (Longest palindromic Substring),Strings
+459,Find Longest Recurring Subsequence in String,Strings
+460,Print all Subsequences of a string,Strings
+461,Print all the permutations of the given string,Strings
+462,Split the Binary string into two substring with equal 0's and 1's,Strings
+463,Word Wrap Problem,Strings
+464,Find next greater number with same set of digits,Strings
+465,Balanced Parenthesis problem,Strings
+466,Word break Problem,Strings
+467,KMP Algorithm,Strings
+468,Convert a Sentence into its equivalent mobile numeric keypad sequence,Strings
+469,Minimum number of bracket reversals needed to make an expression balanced,Strings
+470,Count All Palindromic Subsequence in a given String,Strings
+471,Count of number of given string in 2D character array,Strings
+472,Search a Word in a 2D Grid of characters,Strings
+473,Boyer Moore Algorithm for Pattern Searching,Strings
+474,Converting Roman Numerals to Decimal,Strings
+475,Number of flips to make binary string alternate,Strings
+476,Find the first repeated word in string,Strings
+477,Minimum number of swaps for bracket balancing,Strings
+478,Find the longest common subsequence between two strings,Strings
+479,Program to generate all possible valid IP addresses from given string,Strings
+480,Write a program to find the smallest window that contains all characters of string itself,Strings
+481,Rearrange characters in a string such that no two adjacent are same,Strings
+482,Minimum characters to be added at front to make string palindrome,Strings
+483,"Given a sequence of words, print all anagrams together",Strings
+484,Find the smallest window in a string containing all characters of another string,Strings
+485,Recursively remove all adjacent duplicates,Strings
+486,String matching where one string contains wildcard characters,Strings
+487,Function to find Number of customers who could not get a computer,Strings
+488,Transform One String to Another using Minimum Number of Given Operation,Strings
+489,Check if two given strings are isomorphic to each other,Strings
+490,Recursively print all sentences that can be formed from list of word lists,Strings
+491,Find first and last positions of an element in a sorted array,Binary Search
+492,Find a Fixed Point (Value equal to index) in a given array,Binary Search
+493,Search in a rotated sorted array,Binary Search
+494,Square root of an integer,Binary Search
+495,Maximum and minimum of an array using minimum number of comparisons,Binary Search
+496,Optimum location of point to minimize total distance,Binary Search
+497,Find the repeating and the missing,Binary Search
+498,Find majority element,Binary Search
+499,Searching in an array where adjacent differ by at most k,Binary Search
+500,Find a pair with a given difference,Binary Search
+501,Find four elements that sum to a given value,Binary Search
+502,Maximum sum such that no 2 elements are adjacent,Binary Search
+503,Count triplet with sum smaller than a given value,Binary Search
+504,Merge 2 sorted arrays,Binary Search
+505,Product array Puzzle,Binary Search
+506,Sort array according to count of set bits,Binary Search
+507,Minimum no. of swaps required to sort the array,Binary Search
+508,Bishu and Soldiers,Binary Search
+509,Rasta and Kheshtak,Binary Search
+510,Kth smallest number again,Binary Search
+511,Find pivot element in a sorted array,Binary Search
+512,K-th Element of Two Sorted Arrays,Binary Search
+513,EKOSPOJ,Binary Search
+514,Job Scheduling Algo,Binary Search
+515,Missing Number in AP,Binary Search
+516,Smallest number with atleast n trailing zeroes in factorial,Binary Search
+517,Painters Partition Problem,Binary Search
+518,ROTI-Prata SPOJ,Binary Search
+519,DoubleHelix SPOJ,Binary Search
+520,Subset Sums,Binary Search
+521,Find the inversion count,Binary Search
+522,Implement Merge-sort in-place,Binary Search
+523,Partitioning and Sorting Arrays with Many Repeated Entries,Binary Search
+524,Write a Program to reverse the Linked List (Both Iterative and recursive),Linked List
+525,Reverse a Linked List in group of Given Size,Linked List
+526,Write a program to Detect loop in a linked list,Linked List
+527,Write a program to Delete loop in a linked list,Linked List
+528,Find the starting point of the loop,Linked List
+529,Remove Duplicates in a sorted Linked List,Linked List
+530,Remove Duplicates in a Un-sorted Linked List,Linked List
+531,Write a Program to Move the last element to Front in a Linked List,Linked List
+532,Add 1 to a number represented as a Linked List,Linked List
+533,Add two numbers represented by linked lists,Linked List
+534,Intersection of two Sorted Linked List,Linked List
+535,Intersection Point of two Linked Lists,Linked List
+536,Merge Sort For Linked lists,Linked List
+537,Quicksort for Linked Lists,Linked List
+538,Find the middle Element of a linked list,Linked List
+539,Check if a linked list is a circular linked list,Linked List
+540,Split a Circular linked list into two halves,Linked List
+541,Write a Program to check whether the Singly Linked list is a palindrome or not,Linked List
+542,Deletion from a Circular Linked List,Linked List
+543,Find pairs with a given sum in a DLL,Linked List
+544,Count triplets in a sorted DLL whose sum is equal to given value X,Linked List
+545,Sort a k sorted Doubly Linked list,Linked List
+546,Rotate Doubly Linked list by N nodes,Linked List
+547,Rotate a Doubly Linked list in group of Given Size,Linked List
+548,Can we reverse a linked list in less than O(n)?,Linked List
+549,Why Quicksort is preferred for Arrays and Merge Sort for Linked Lists?,Linked List
+550,Flatten a Linked List,Linked List
+551,"Sort a LL of 0's, 1's and 2's",Linked List
+552,Clone a linked list with next and random pointer,Linked List
+553,Merge K sorted Linked list,Linked List
+554,Multiply 2 no. represented by LL,Linked List
+555,Delete nodes which have a greater value on right side,Linked List
+556,Segregate even and odd nodes in a Linked List,Linked List
+557,Program for n'th node from the end of a Linked List,Linked List
+558,Count set bits in an integer,Bit Manipulation
+559,Find the two non-repeating elements in an array of repeating elements,Bit Manipulation
+560,Count number of bits to be flipped to convert A to B,Bit Manipulation
+561,Count total set bits in all numbers from 1 to n,Bit Manipulation
+562,Program to find whether a no is power of two,Bit Manipulation
+563,Find position of the only set bit,Bit Manipulation
+564,Copy set bits in a range,Bit Manipulation
+565,"Divide two integers without using multiplication, division and mod operator",Bit Manipulation
+566,"Calculate square of a number without using *, / and pow()",Bit Manipulation
+567,Activity Selection Problem,Greedy
+568,Huffman Coding,Greedy
+569,Water Connection Problem,Greedy
+570,Fractional Knapsack Problem,Greedy
+571,Greedy Algorithm to find Minimum number of Coins,Greedy
+572,Maximum trains for which stoppage can be provided,Greedy
+573,Minimum Platforms Problem,Greedy
+574,Buy Maximum Stocks if i stocks can be bought on i-th day,Greedy
+575,Find the minimum and maximum amount to buy all N candies,Greedy
+576,Minimize Cash Flow among a given set of friends who have borrowed money from each other,Greedy
+577,Minimum Cost to cut a board into squares,Greedy
+578,Check if it is possible to survive on Island,Greedy
+579,Find maximum meetings in one room,Greedy
+580,Maximum product subset of an array,Greedy
+581,Maximize array sum after K negations,Greedy
+582,Maximize the sum of arr[i]*i,Greedy
+583,Maximum sum of absolute difference of an array,Greedy
+584,Maximize sum of consecutive differences in a circular array,Greedy
+585,Minimum sum of absolute difference of pairs of two arrays,Greedy
+586,Program for Shortest Job First (or SJF) CPU Scheduling,Greedy
+587,Smallest subset with sum greater than all other elements,Greedy
+588,DEFKIN - Defense of a Kingdom,Greedy
+589,DIEHARD - DIE HARD,Greedy
+590,GERGOVIA - Wine trading in Gergovia,Greedy
+591,Picking Up Chicks,Greedy
+592,CHOCOLA - Chocolate,Greedy
+593,ARRANGE - Arranging Amplifiers,Greedy
+594,K Centers Problem,Greedy
+595,Minimum Cost of ropes,Greedy
+596,Find smallest number with given number of digits and sum of digits,Greedy
+597,Rearrange characters in a string such that no two adjacent are same (Greedy),Greedy
+598,Find maximum sum possible equal sum of three stacks,Greedy
+599,Rat in a maze Problem,Recursion
+600,Printing all solutions in N-Queen,Recursion
+601,Word Break Problem using Backtracking,Recursion
+602,Remove Invalid Parentheses,Recursion
+603,Print all palindromic partitions of a string,Recursion
+604,Subset Sum Problem,Recursion
+605,The Knight's tour problem,Recursion
+606,Tug of War,Recursion
+607,Find shortest safe route in a path with landmines,Recursion
+608,Combinational Sum,Recursion
+609,Find Maximum number possible by doing at-most K swaps,Recursion
+610,Print all permutations of a string,Recursion
+611,Find if there is a path of more than k length from a source,Recursion
+612,Longest Possible Route in a Matrix with Hurdles,Recursion
+613,Print all possible paths from top left to bottom right of a mXn matrix,Recursion
+614,Partition of a set into K subsets with equal sum,Recursion
+615,Find the K-th Permutation Sequence of first N natural numbers,Recursion
+616,Coin Change Problem,Dynamic Programming
+617,Knapsack Problem,Dynamic Programming
+618,Binomial Coefficient Problem,Dynamic Programming
+619,Permutation Coefficient Problem,Dynamic Programming
+620,Program for nth Catalan Number,Dynamic Programming
+621,Friends Pairing Problem,Dynamic Programming
+622,Gold Mine Problem,Dynamic Programming
+623,Assembly Line Scheduling Problem,Dynamic Programming
+624,Painting the Fence problem,Dynamic Programming
+625,Maximize The Cut Segments,Dynamic Programming
+626,Longest Repeated Subsequence,Dynamic Programming
+627,Space Optimized Solution of LCS,Dynamic Programming
+628,LCS of three strings,Dynamic Programming
+629,Maximum Sum Increasing Subsequence,Dynamic Programming
+630,Count all subsequences having product less than K,Dynamic Programming
+631,Longest subsequence such that difference between adjacent is one,Dynamic Programming
+632,Maximum subsequence sum such that no three are consecutive,Dynamic Programming
+633,Egg Dropping Problem,Dynamic Programming
+634,Maximum Length Chain of Pairs,Dynamic Programming
+635,Maximum size square sub-matrix with all 1s,Dynamic Programming
+636,Maximum sum of pairs with specific difference,Dynamic Programming
+637,Min Cost Path Problem,Dynamic Programming
+638,Maximum difference of zeros and ones in binary string,Dynamic Programming
+639,Minimum number of jumps to reach end,Dynamic Programming
+640,Minimum cost to fill given weight in a bag,Dynamic Programming
+641,Minimum removals from array to make max-min <= K,Dynamic Programming
+642,Count number of ways to reach a given score in a game,Dynamic Programming
+643,Count Balanced Binary Trees of Height h,Dynamic Programming
+644,Largest Sum Contiguous Subarray,Dynamic Programming
+645,Smallest sum contiguous subarray,Dynamic Programming
+646,Unbounded Knapsack (Repetition of items allowed),Dynamic Programming
+647,Word Break Problem (DP),Dynamic Programming
+648,Largest Independent Set Problem,Dynamic Programming
+649,Partition problem,Dynamic Programming
+650,Longest alternating subsequence,Dynamic Programming
+651,Weighted Job Scheduling,Dynamic Programming
+652,Coin game winner where every player has three choices,Dynamic Programming
+653,Count Derangements (Permutation such that no element appears in its original position),Dynamic Programming
+654,Optimal Strategy for a Game,Dynamic Programming
+655,Optimal Binary Search Tree,Dynamic Programming
+656,Palindrome Partitioning Problem,Dynamic Programming
+657,Word Wrap Problem (DP),Dynamic Programming
+658,Mobile Numeric Keypad Problem,Dynamic Programming
+659,Boolean Parenthesization Problem,Dynamic Programming
+660,Largest rectangular sub-matrix whose sum is 0,Dynamic Programming
+661,Largest area rectangular sub-matrix with equal number of 1's and 0's,Dynamic Programming
+662,Maximum sum rectangle in a 2D matrix,Dynamic Programming
+663,Maximum profit by buying and selling a share at most k times,Dynamic Programming
+664,Find if a string is interleaved of two other strings,Dynamic Programming
+665,Maximum Length of Pair Chain,Dynamic Programming
+666,Implement Stack from Scratch,Stack and Queues
+667,Implement Queue from Scratch,Stack and Queues
+668,Implement 2 stack in an array,Stack and Queues
+669,Find the middle element of a stack,Stack and Queues
+670,Implement N stacks in an Array,Stack and Queues
+671,Check the expression has valid or Balanced parenthesis or not,Stack and Queues
+672,Reverse a String using Stack,Stack and Queues
+673,Design a Stack that supports getMin() in O(1) time and O(1) extra space,Stack and Queues
+674,Find the next Greater element,Stack and Queues
+675,The celebrity Problem,Stack and Queues
+676,Arithmetic Expression evaluation,Stack and Queues
+677,Evaluation of Postfix expression,Stack and Queues
+678,Implement a method to insert an element at its bottom without using any other data structure,Stack and Queues
+679,Reverse a stack using recursion,Stack and Queues
+680,Merge Overlapping Intervals (Stack),Stack and Queues
+681,Largest rectangular Area in Histogram,Stack and Queues
+682,Length of the Longest Valid Substring,Stack and Queues
+683,Expression contains redundant bracket or not,Stack and Queues
+684,Implement Stack using Deque,Stack and Queues
+685,Stack Permutations (Check if an array is stack permutation of other),Stack and Queues
+686,Implement n queue in an array,Stack and Queues
+687,Implement a Circular queue,Stack and Queues
+688,LRU Cache Implementation,Stack and Queues
+689,Reverse a Queue using recursion,Stack and Queues
+690,Reverse the first K elements of a queue,Stack and Queues
+691,Interleave the first half of the queue with second half,Stack and Queues
+692,Find the first circular tour that visits all Petrol Pumps,Stack and Queues
+693,Minimum time required to rot all oranges,Stack and Queues
+694,Distance of nearest cell having 1 in a binary matrix,Stack and Queues
+695,First negative integer in every window of size k,Stack and Queues
+696,Check if all levels of two trees are anagrams or not,Stack and Queues
+697,Sum of minimum and maximum elements of all subarrays of size k,Stack and Queues
+698,Minimum sum of squares of character counts in a given string after removing k characters,Stack and Queues
+699,Queue based approach for first non-repeating character in a stream,Stack and Queues
+700,Reverse Level Order traversal,Binary Trees
+701,Height of a tree,Binary Trees
+702,Diameter of a tree,Binary Trees
+703,Mirror of a tree,Binary Trees
+704,Inorder Traversal of a tree both using recursion and Iteration,Binary Trees
+705,Preorder Traversal of a tree both using recursion and Iteration,Binary Trees
+706,Postorder Traversal of a tree both using recursion and Iteration,Binary Trees
+707,Left View of a tree,Binary Trees
+708,Right View of Tree,Binary Trees
+709,Top View of a tree,Binary Trees
+710,Bottom View of a tree,Binary Trees
+711,Zig-Zag traversal of a binary tree,Binary Trees
+712,Check if a tree is balanced or not,Binary Trees
+713,Diagonal Traversal of a Binary tree,Binary Trees
+714,Boundary traversal of a Binary tree,Binary Trees
+715,Construct Binary Tree from String with Bracket Representation,Binary Trees
+716,Convert Binary tree into Doubly Linked List,Binary Trees
+717,Convert Binary tree into Sum tree,Binary Trees
+718,Construct Binary tree from Inorder and preorder traversal,Binary Trees
+719,Find minimum swaps required to convert a Binary tree into BST,Binary Trees
+720,Check if Binary tree is Sum tree or not,Binary Trees
+721,Check if all leaf nodes are at same level or not,Binary Trees
+722,Check if a Binary Tree contains duplicate subtrees of size 2 or more,Binary Trees
+723,Check if 2 trees are mirror or not,Binary Trees
+724,Sum of Nodes on the Longest path from root to leaf node,Binary Trees
+725,Check if given graph is tree or not,Binary Trees
+726,Find Largest subtree sum in a tree,Binary Trees
+727,Maximum Sum of nodes in Binary tree such that no two are adjacent,Binary Trees
+728,Print all K Sum paths in a Binary tree,Binary Trees
+729,Find LCA in a Binary tree,Binary Trees
+730,Find distance between 2 nodes in a Binary tree,Binary Trees
+731,Kth Ancestor of node in a Binary tree,Binary Trees
+732,Find all Duplicate subtrees in a Binary tree,Binary Trees
+733,Tree Isomorphism Problem,Binary Trees
+734,Find a value in a BST,Binary Search Trees
+735,Deletion of a node in a BST,Binary Search Trees
+736,Find min and max value in a BST,Binary Search Trees
+737,Find inorder successor and inorder predecessor in a BST,Binary Search Trees
+738,Populate Inorder successor of all nodes,Binary Search Trees
+739,Find LCA of 2 nodes in a BST,Binary Search Trees
+740,Construct BST from preorder traversal,Binary Search Trees
+741,Convert Binary tree into BST,Binary Search Trees
+742,Convert a normal BST into a Balanced BST,Binary Search Trees
+743,Merge two BST,Binary Search Trees
+744,Find Kth largest element in a BST,Binary Search Trees
+745,Find Kth smallest element in a BST,Binary Search Trees
+746,Count pairs from 2 BST whose sum is equal to given value X,Binary Search Trees
+747,Find the median of BST in O(n) time and O(1) space,Binary Search Trees
+748,Count BST nodes that lie in a given range,Binary Search Trees
+749,Replace every element with the least greater element on its right,Binary Search Trees
+750,"Given n appointments, find the conflicting appointments",Binary Search Trees
+751,Check preorder is valid or not,Binary Search Trees
+752,Check whether BST contains Dead end,Binary Search Trees
+753,Largest BST in a Binary Tree,Binary Search Trees
+754,Flatten BST to sorted list,Binary Search Trees
+755,"Create a Graph, print it",Graphs
+756,Implement BFS algorithm,Graphs
+757,Implement DFS Algo,Graphs
+758,Detect Cycle in Directed Graph using BFS/DFS Algo,Graphs
+759,Detect Cycle in UnDirected Graph using BFS/DFS Algo,Graphs
+760,Search in a Maze,Graphs
+761,Minimum Step by Knight,Graphs
+762,Flood fill algo,Graphs
+763,Clone a graph,Graphs
+764,Making wired Connections,Graphs
+765,Word Ladder,Graphs
+766,Dijkstra algo,Graphs
+767,Implement Topological Sort,Graphs
+768,Minimum time taken by each job to be completed given by a Directed Acyclic Graph,Graphs
+769,Find whether it is possible to finish all tasks or not from given dependencies,Graphs
+770,Find the no. of Islands,Graphs
+771,"Given a sorted Dictionary of an Alien Language, find order of characters",Graphs
+772,Implement Kruskal's Algorithm,Graphs
+773,Implement Prim's Algorithm,Graphs
+774,Total no. of Spanning tree in a graph,Graphs
+775,Implement Bellman Ford Algorithm,Graphs
+776,Implement Floyd Warshall Algorithm,Graphs
+777,Travelling Salesman Problem,Graphs
+778,Graph Colouring Problem,Graphs
+779,Snake and Ladders Problem,Graphs
+780,Find bridge in a graph,Graphs
+781,Count Strongly connected Components (Kosaraju Algo),Graphs
+782,Check whether a graph is Bipartite or Not,Graphs
+783,Detect Negative cycle in a graph,Graphs
+784,Longest path in a Directed Acyclic Graph,Graphs
+785,Journey to the Moon,Graphs
+786,Cheapest Flights Within K Stops,Graphs
+787,Oliver and the Game,Graphs
+788,Water Jug problem using BFS,Graphs
+789,M-Colouring Problem,Graphs
+790,Minimum edges to reverse to make path from source to destination,Graphs
+791,Paths to travel each nodes using each edge (Seven Bridges),Graphs
+792,Vertex Cover Problem,Graphs
+793,Chinese Postman or Route Inspection,Graphs
+794,Number of Triangles in a Directed and Undirected Graph,Graphs
+795,Minimise the cashflow among a given set of friends who have borrowed money from each other,Graphs
+796,Two Clique Problem,Graphs
+797,Implement a Maxheap/MinHeap using arrays and recursion,Heaps
+798,Sort an Array using heap (HeapSort),Heaps
+799,Maximum of all subarrays of size k,Heaps
+800,K largest element in an array,Heaps
+801,Kth smallest and largest element in an unsorted array,Heaps
+802,Merge K sorted arrays,Heaps
+803,Merge 2 Binary Max Heaps,Heaps
+804,Kth largest sum continuous subarrays,Heaps
+805,Reorganize strings,Heaps
+806,Merge K Sorted Linked Lists,Heaps
+807,Smallest range in K Lists,Heaps
+808,Median in a stream of Integers,Heaps
+809,Check if a Binary Tree is Heap,Heaps
+810,Connect n ropes with minimum cost,Heaps
+811,Convert BST to Min Heap,Heaps
+812,Rearrange characters in a string such that no two adjacent are same (Heap),Heaps
+813,Minimum sum of two numbers formed from digits of an array,Heaps
+814,Construct a trie from scratch,Tries
+815,Find shortest unique prefix for every word in a given list,Tries
+816,Word Break Problem (Trie solution),Tries
+817,"Given a sequence of words, print all anagrams together (Trie)",Tries
+818,Implement a Phone Directory,Tries
+819,Print unique rows in a given boolean matrix,Tries

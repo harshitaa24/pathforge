@@ -2,131 +2,153 @@ document.addEventListener(
     "DOMContentLoaded",
     () => {
 
-    const signupForm =
-        document.getElementById(
-            "signupForm"
-        );
+        const signupForm =
+            document.getElementById(
+                "signupForm"
+            );
 
-    const loginForm =
-        document.getElementById(
-            "loginForm"
-        );
+        const loginForm =
+            document.getElementById(
+                "loginForm"
+            );
 
-    // SIGNUP
+        // SIGNUP
 
-    if(signupForm){
+        if (signupForm) {
 
-        signupForm.addEventListener(
-            "submit",
-            async (e) => {
+            signupForm.addEventListener(
+                "submit",
+                async (e) => {
 
-            e.preventDefault();
+                    e.preventDefault();
 
-            const name =
-                document
-                    .getElementById(
-                        "name"
-                    ).value;
+                    const name =
+                        document
+                            .getElementById(
+                                "name"
+                            ).value;
 
-            const email =
-                document
-                    .getElementById(
-                        "email"
-                    ).value;
+                    const email =
+                        document
+                            .getElementById(
+                                "email"
+                            ).value;
 
-            const password =
-                document
-                    .getElementById(
-                        "password"
-                    ).value;
+                    const password =
+                        document
+                            .getElementById(
+                                "password"
+                            ).value;
 
-            const leetcodeUsername =
-                document
-                    .getElementById(
-                        "leetcodeUsername"
-                    ).value;
+                    const leetcodeUsername =
+                        document
+                            .getElementById(
+                                "leetcodeUsername"
+                            ).value;
 
-            const response =
-                await signup({
-                    name,
-                    email,
-                    password,
-                    leetcodeUsername
-                });
+                    const platform =
+                        document
+                            .getElementById(
+                                "platform"
+                            ).value;
 
-            if(response.success){
+                    const response =
+                        await signup({
+                            name,
+                            email,
+                            password,
+                            leetcodeUsername,
+                            platform
+                        });
 
-                sessionStorage
-                    .setItem(
-                        "email",
-                        email
-                    );
+                    if (response.success) {
 
-                alert(
-                    "Signup successful 🚀"
-                );
+                        sessionStorage
+                            .setItem(
+                                "email",
+                                email
+                            );
+                            
 
-                window.location.href =
-                    "dashboard.html";
+                        alert(
+                            "Signup successful 🚀"
+                        );
 
-            } else {
+                        window.location.href =
+                            "dashboard.html";
 
-                alert(
-                    response.message
-                );
-            }
-        });
+                    } else {
+
+                        alert(
+                            response.message
+                        );
+                    }
+                }
+            );
+        }
+
+        // LOGIN
+
+        if (loginForm) {
+
+            loginForm.addEventListener(
+                "submit",
+                async (e) => {
+
+                    e.preventDefault();
+
+                    const email =
+                        document
+                            .getElementById(
+                                "email"
+                            ).value;
+
+                    const password =
+                        document
+                            .getElementById(
+                                "password"
+                            ).value;
+
+                    const response =
+                        await login({
+                            email,
+                            password
+                        });
+
+                    if (response.success) {
+
+                        sessionStorage
+                            .setItem(
+                                "email",
+                                email
+                            );
+
+                        alert(
+                            "Login successful 🚀"
+                        );
+
+                        if (
+                            response.platform ===
+                            "GFG"
+                        ) {
+
+                            window.location.href =
+                                "gfg-dashboard.html";
+
+                        } else {
+
+                            window.location.href =
+                                "dashboard.html";
+                        }
+
+                    } else {
+
+                        alert(
+                            response.message
+                        );
+                    }
+                }
+            );
+        }
     }
-
-    // LOGIN
-
-    if(loginForm){
-
-        loginForm.addEventListener(
-            "submit",
-            async (e) => {
-
-            e.preventDefault();
-
-            const email =
-                document
-                    .getElementById(
-                        "email"
-                    ).value;
-
-            const password =
-                document
-                    .getElementById(
-                        "password"
-                    ).value;
-
-            const response =
-                await login({
-                    email,
-                    password
-                });
-
-            if(response.success){
-
-                sessionStorage
-                    .setItem(
-                        "email",
-                        email
-                    );
-
-                alert(
-                    "Login successful 🚀"
-                );
-
-                window.location.href =
-                    "dashboard.html";
-
-            } else {
-
-                alert(
-                    response.message
-                );
-            }
-        });
-    }
-});
+);

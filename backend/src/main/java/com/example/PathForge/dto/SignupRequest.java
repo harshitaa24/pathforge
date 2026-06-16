@@ -7,6 +7,7 @@ public class SignupRequest {
     private String email;
     private String password;
     private String leetcodeUsername;
+    private String platform;
 
     public SignupRequest() {
     }
@@ -42,4 +43,12 @@ public class SignupRequest {
     public void setLeetcodeUsername(String leetcodeUsername) {
         this.leetcodeUsername = leetcodeUsername;
     }
+
+    public String getPlatform() {
+    return platform;
+}
+
+public void setPlatform(String platform) {
+    this.platform = platform;
+}
 }

@@ -72,6 +72,93 @@ public class WeakAreaDetector {
         );
     }
 
+    public AnalyticsResult
+analyzeGfgTopics(
+        List<
+                com.example
+                        .PathForge
+                        .gfg
+                        .GfgTopicStats
+                > topics
+) {
+
+    List<TopicInsight>
+            weak =
+            new ArrayList<>();
+
+    List<TopicInsight>
+            moderate =
+            new ArrayList<>();
+
+    List<TopicInsight>
+            strong =
+            new ArrayList<>();
+
+    for(
+            com.example
+                    .PathForge
+                    .gfg
+                    .GfgTopicStats topic
+            : topics
+    ) {
+
+        String topicName =
+                topic
+                        .getTopicName();
+
+        int solved =
+                topic
+                        .getSolvedCount();
+
+        int score =
+                calculateScore(
+                        topicName,
+                        solved
+                );
+
+        String reason =
+                generateReason(
+                        solved,
+                        score
+                );
+
+        TopicInsight insight =
+                new TopicInsight(
+                        topicName,
+                        solved,
+                        score,
+                        reason
+                );
+
+        if(score < 40) {
+
+            weak.add(
+                    insight
+            );
+
+        } else if(
+                score <= 70
+        ) {
+
+            moderate.add(
+                    insight
+            );
+
+        } else {
+
+            strong.add(
+                    insight
+            );
+        }
+    }
+
+    return new AnalyticsResult(
+            weak,
+            moderate,
+            strong
+    );
+}
+
     private int calculateScore(
             String topicName,
             int solved) {
@@ -123,4 +210,6 @@ public class WeakAreaDetector {
 
         return "Good topic coverage";
     }
+
+    
 }
