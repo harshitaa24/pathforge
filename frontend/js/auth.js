@@ -12,7 +12,54 @@ document.addEventListener(
                 "loginForm"
             );
 
+        // ==========================
+        // CHANGE USERNAME PLACEHOLDER
+        // ==========================
+
+        const platformSelect =
+            document.getElementById(
+                "platform"
+            );
+
+        const usernameInput =
+            document.getElementById(
+                "leetcodeUsername"
+            );
+
+        if (
+            platformSelect &&
+            usernameInput
+        ) {
+
+            function updatePlaceholder() {
+
+                if (
+                    platformSelect.value ===
+                    "GFG"
+                ) {
+
+                    usernameInput.placeholder =
+                        "GeeksforGeeks Username";
+
+                } else {
+
+                    usernameInput.placeholder =
+                        "LeetCode Username";
+                }
+
+            }
+
+            updatePlaceholder();
+
+            platformSelect.addEventListener(
+                "change",
+                updatePlaceholder
+            );
+        }
+
+        // ==========================
         // SIGNUP
+        // ==========================
 
         if (signupForm) {
 
@@ -63,19 +110,34 @@ document.addEventListener(
 
                     if (response.success) {
 
-                        sessionStorage
-                            .setItem(
-                                "email",
-                                email
-                            );
-                            
+                        sessionStorage.setItem(
+                            "email",
+                            email
+                        );
+
+                        // SAVE PLATFORM
+                        sessionStorage.setItem(
+                            "platform",
+                            platform
+                        );
 
                         alert(
                             "Signup successful 🚀"
                         );
 
-                        window.location.href =
-                            "dashboard.html";
+                        if (
+                            platform ===
+                            "GFG"
+                        ) {
+
+                            window.location.href =
+                                "gfg-dashboard.html";
+
+                        } else {
+
+                            window.location.href =
+                                "dashboard.html";
+                        }
 
                     } else {
 
@@ -83,11 +145,14 @@ document.addEventListener(
                             response.message
                         );
                     }
+
                 }
             );
         }
 
+        // ==========================
         // LOGIN
+        // ==========================
 
         if (loginForm) {
 
@@ -115,13 +180,20 @@ document.addEventListener(
                             password
                         });
 
+                    console.log(response);
+
                     if (response.success) {
 
-                        sessionStorage
-                            .setItem(
-                                "email",
-                                email
-                            );
+                        sessionStorage.setItem(
+                            "email",
+                            email
+                        );
+
+                        // SAVE PLATFORM
+                        sessionStorage.setItem(
+                            "platform",
+                            response.platform
+                        );
 
                         alert(
                             "Login successful 🚀"
@@ -147,8 +219,10 @@ document.addEventListener(
                             response.message
                         );
                     }
+
                 }
             );
         }
+
     }
 );
