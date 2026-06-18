@@ -1,170 +1,221 @@
 # 🚀 PathForge
 
-### *Know your coding gaps. Fix them strategically.*
+> **Know your coding gaps. Improve them strategically.**
 
-PathForge is an intelligent **LeetCode profile analyzer** that fetches real coding data and provides personalized insights into weak topics, difficulty gaps, consistency patterns, and structured learning roadmaps.
+PathForge is a **multi-platform coding analytics platform** that analyzes coding profiles from **LeetCode** and **GeeksforGeeks** to provide personalized insights into topic strengths, coding consistency, interview readiness, and structured learning roadmaps.
 
-Instead of generic advice or self-reported assessments, PathForge analyzes a user's **actual LeetCode problem-solving history** to recommend what to improve and how to improve it.
-
----
-
-## ✨ Features
-
-### 🔐 Authentication
-
-* User Signup & Login
-* Secure user data storage
-* Session-based login flow
-
-### 📊 Real LeetCode Analytics
-
-PathForge connects to your **public LeetCode profile** using the **LeetCode GraphQL API** and fetches:
-
-* Total problems solved
-* Difficulty distribution (Easy / Medium / Hard)
-* Contest rating
-* Submission activity
-* Topic-wise problem solving
+Instead of generic advice, PathForge evaluates a user's actual coding history and recommends exactly **what to improve** and **how to improve it**.
 
 ---
 
-### 🧠 Smart Topic Intelligence
+# ✨ Features
 
-Automatically identifies:
+## 🔐 Authentication
 
-* 🔴 **Weak Topics** — areas with very low exposure
-* 🟡 **Moderate Topics** — topics needing more practice
-* 🟢 **Strong Topics** — consistently practiced areas
-
----
-
-### 📈 Readiness Score
-
-PathForge generates a **0–100 Interview Readiness Score** based on:
-
-* Topic mastery
-* Consistency
-* Contest performance
-* Problem difficulty balance
+- Secure Signup & Login
+- Session-based Authentication
+- Platform Selection (LeetCode / GeeksforGeeks)
 
 ---
 
-### 🔥 Coding Profile Badge
+## 📊 Coding Profile Analytics
 
-PathForge categorizes users into coding profiles using intelligent rule-based analysis.
+### 🟠 LeetCode Integration
 
-Examples:
+- GraphQL API Integration
+- Total Problems Solved
+- Difficulty Distribution
+- Contest Rating
+- Submission Calendar
+- Topic-wise Problem Analysis
 
-* 🌱 Beginner Explorer
-* 🔥 Consistent Grinder
-* ⚡ Balanced Solver
-* 🏆 Contest Warrior
+### 🟢 GeeksforGeeks Integration
 
----
-
-### 📅 Consistency Tracking
-
-Tracks:
-
-* Coding streaks
-* Submission activity
-* Problem-solving consistency
-
-to help users maintain momentum.
+- Profile Analysis
+- Difficulty Distribution
+- Submission Activity
+- Current Coding Streak
+- Primary Programming Language
+- Topic Mapping from Solved Problems
 
 ---
 
-### 🛣️ Personalized Learning Roadmap
+## 🧠 Smart Topic Intelligence
 
-Generates a **phase-wise roadmap** based on:
+Automatically classifies topics into:
 
-* Weak topics
-* Topic exposure gaps
-* Difficulty imbalance
-* Solving patterns
+- 🔴 Weak Topics
+- 🟡 Moderate Topics
+- 🟢 Strong Topics
 
-Includes curated resources such as:
-
-* NeetCode
-* Striver DSA
-* LeetCode topic practice
+using intelligent topic-wise analysis.
 
 ---
 
-### 📉 Interactive Visualizations
+## 📈 Interview Readiness Score
 
-* Difficulty Distribution Chart
-* Topic Radar Chart
-* Analytics Dashboard
+Generates a personalized readiness score using:
 
----
-
-## 🛠️ Tech Stack
-
-| Layer      | Technology                      |
-| ---------- | ------------------------------- |
-| Frontend   | HTML, CSS, JavaScript, Chart.js |
-| Backend    | Java, Spring Boot               |
-| Database   | SQLite                          |
-| Build Tool | Maven                           |
-| API        | LeetCode GraphQL API            |
-
+- Topic Mastery
+- Coding Consistency
+- Difficulty Balance
+- Contest Performance (LeetCode)
 
 ---
 
-## 🧩 How It Works
+## 🔥 Consistency Tracking
 
-### 1️⃣ User Authentication
+Tracks coding behavior using:
 
-Users sign up using:
-
-* Name
-* Email
-* Password
-* LeetCode Username
+- Current Streak
+- Active Coding Days
+- Submission Activity
+- Consistency Score
 
 ---
 
-### 2️⃣ LeetCode Data Fetching
+## 🛣️ Personalized Learning Roadmap
 
-PathForge fetches real user statistics using the **LeetCode GraphQL API**.
+Automatically generates a roadmap based on your weakest topics.
+
+Each roadmap phase includes:
+
+- 🎯 Learning Goals
+- 🤔 Why this topic needs attention
+- 📚 Curated Learning Resources
+- 📈 Progressive Learning Plan
 
 ---
 
-### 3️⃣ Analytics Engine
+## 📉 Interactive Dashboard
 
-The system performs:
+Visualizes coding progress through:
 
-#### Topic Analysis
+- Difficulty Distribution Chart
+- Topic Coverage Radar Chart
+- Analytics Dashboard
 
-Detects weak, moderate, and strong problem-solving areas.
+---
 
-#### Consistency Analysis
+# 🛠️ Tech Stack
 
-Measures streaks and coding regularity.
+| Layer | Technology |
+|--------|------------|
+| **Frontend** | HTML, CSS, JavaScript, Chart.js |
+| **Backend** | Java, Spring Boot |
+| **Database** | SQLite |
+| **Build Tool** | Maven |
+| **API** | LeetCode GraphQL API |
+| **Data Source** | GeeksforGeeks Profile Integration |
 
-#### Readiness Calculation
+---
+
+# 🧩 How It Works
+
+## 1️⃣ User Authentication
+
+Users sign up with:
+
+- Name
+- Email
+- Password
+- Coding Username
+- Platform Selection (LeetCode / GeeksforGeeks)
+
+---
+
+## 2️⃣ Profile Data Collection
+
+Depending on the selected platform, PathForge fetches coding statistics from:
+
+- LeetCode GraphQL API
+- GeeksforGeeks Profile Data & Internal API
+
+---
+
+## 3️⃣ Analytics Engine
+
+The analytics engine performs:
+
+### 📌 Topic Analysis
+
+- Detects Weak Topics
+- Detects Moderate Topics
+- Detects Strong Topics
+
+### 📌 Consistency Analysis
+
+Measures:
+
+- Coding Streak
+- Active Days
+- Submission Activity
+
+### 📌 Readiness Calculation
 
 Combines:
 
-```txt
-topic mastery
-consistency
-contest performance
-difficulty balance
-```
+- Topic Mastery
+- Coding Consistency
+- Difficulty Balance
+- Contest Performance (LeetCode)
 
 to estimate interview preparedness.
 
 ---
 
-### 4️⃣ Personalized Roadmap Generation
+## 4️⃣ Personalized Roadmap Generation
 
-Creates:
+Creates structured learning phases based on:
 
-* Weekly learning phases
-* Topic-focused goals
-* Practice recommendations
-* Curated resources
+- Weak Topics
+- Topic Exposure
+- Difficulty Balance
+- Coding Patterns
+
+Each phase contains:
+
+- Learning Goals
+- Topic Explanation
+- Curated Resources
 
 ---
+
+# 📂 Project Structure
+
+```
+PathForge
+│
+├── backend/
+│   ├── analytics/
+│   ├── auth/
+│   ├── gfg/
+│   ├── leetcode/
+│   ├── recommendation/
+│   ├── user/
+│   └── ml/
+│
+├── frontend/
+│   ├── css/
+│   ├── js/
+│   └── *.html
+│
+└── README.md
+```
+
+---
+
+# 🚀 Future Improvements
+
+- 🤖 AI-powered Problem Recommendations
+- 📅 Daily Coding Planner
+- 📊 Progress Tracking Over Time
+- 🏢 Company-specific Interview Preparation
+- 🏆 Coding Leaderboards
+- 💻 Support for Codeforces & CodeChef
+
+---
+
+---
+
+## ⭐ If you found this project interesting, consider giving it a star!
